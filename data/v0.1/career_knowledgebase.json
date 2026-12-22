@@ -1,0 +1,1074 @@
+{
+  "dataset_version": "1.0",
+  "careers": [
+    {
+      "career_id": "CAR-001",
+      "career_title": "Data Scientist",
+      "description": "Uses data and computational methods to investigate problems and build models.",
+      "typical_responsibilities": [
+        "Analyse datasets",
+        "Build and evaluate models",
+        "Communicate analytical findings"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Degree in a quantitative discipline",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Python",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Statistics",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Data analysis",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "SQL",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Analytical thinking",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Written communication",
+          "description": "",
+          "importance": 6
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 5
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "Experience analysing datasets",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 800000,
+        "maximum": 3500000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Independent work",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Client interaction",
+          "description": "",
+          "importance": 4
+        },
+        {
+          "characteristic": "Analytical problem solving",
+          "description": "",
+          "importance": 9
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Intellectually varied work",
+          "score": 8
+        },
+        {
+          "characteristic": "Transferable analytical skills",
+          "score": 8
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Time spent cleaning data",
+          "score": 6
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-001",
+          "text": "Some practitioners enjoy combining programming with analytical investigation.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-002",
+      "career_title": "Machine Learning Engineer",
+      "description": "Builds, deploys and maintains software systems using machine-learning models.",
+      "typical_responsibilities": [
+        "Develop model-serving systems",
+        "Prepare data and model pipelines",
+        "Monitor production models"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Degree in computing or quantitative discipline",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Python",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Software design",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Statistics",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Databases",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Problem solving",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Written communication",
+          "description": "",
+          "importance": 5
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "Software development experience",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 1000000,
+        "maximum": 4500000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Independent work",
+          "description": "",
+          "importance": 6
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Analytical problem solving",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Opportunity to build practical systems",
+          "score": 9
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Ongoing maintenance responsibilities",
+          "score": 6
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-002",
+          "text": "Some practitioners enjoy seeing models become working products.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-003",
+      "career_title": "AI Research Scientist",
+      "description": "Investigates new methods, theories and applications in artificial intelligence.",
+      "typical_responsibilities": [
+        "Formulate research questions",
+        "Design experiments",
+        "Analyse and communicate findings"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Advanced degree in a relevant discipline",
+          "description": "",
+          "importance": 9
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Python",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Mathematical modelling",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Research methods",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Statistics",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Critical thinking",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Technical writing",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Independent work",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "Research experience",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 1200000,
+        "maximum": 5000000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Independent work",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Research and experimentation",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Opportunity to investigate open questions",
+          "score": 9
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Uncertain research outcomes",
+          "score": 7
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-003",
+          "text": "Some researchers value intellectual autonomy but find uncertain timelines challenging.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-004",
+      "career_title": "Software Engineer",
+      "description": "Designs, implements, tests and maintains software applications.",
+      "typical_responsibilities": [
+        "Write and review code",
+        "Design software components",
+        "Debug applications"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Computing education or equivalent preparation",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Programming",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Software design",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Databases",
+          "description": "",
+          "importance": 6
+        },
+        {
+          "characteristic": "Python",
+          "description": "",
+          "importance": 5
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Problem solving",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Written communication",
+          "description": "",
+          "importance": 5
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "Software development experience",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 600000,
+        "maximum": 3500000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Independent work",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Client interaction",
+          "description": "",
+          "importance": 3
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Broad range of industries",
+          "score": 8
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Time pressure around releases",
+          "score": 6
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-004",
+          "text": "Some engineers enjoy turning requirements into working systems.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-005",
+      "career_title": "Product Manager",
+      "description": "Connects user needs, business priorities and engineering execution.",
+      "typical_responsibilities": [
+        "Define product priorities",
+        "Gather stakeholder needs",
+        "Coordinate product delivery"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Relevant degree or equivalent experience",
+          "description": "",
+          "importance": 5
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Data analysis",
+          "description": "",
+          "importance": 6
+        },
+        {
+          "characteristic": "Spreadsheet modelling",
+          "description": "",
+          "importance": 5
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Communication",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Leadership",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Negotiation",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "Cross-functional coordination",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 1200000,
+        "maximum": 5000000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Client interaction",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Strategic problem solving",
+          "description": "",
+          "importance": 9
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Broad organisational exposure",
+          "score": 8
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Frequent meetings and coordination",
+          "score": 8
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-005",
+          "text": "Some practitioners enjoy shaping product direction; others find stakeholder coordination demanding.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-006",
+      "career_title": "Management Consultant",
+      "description": "Helps organisations analyse business problems and develop recommendations.",
+      "typical_responsibilities": [
+        "Analyse organisational problems",
+        "Conduct stakeholder interviews",
+        "Prepare recommendations"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Relevant university degree",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Data analysis",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Spreadsheet modelling",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Presentation software",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Communication",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Analytical thinking",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Negotiation",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "Client-facing project experience",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 1000000,
+        "maximum": 4500000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Client interaction",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Frequent travel",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Exposure to varied organisations",
+          "score": 9
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Travel and demanding schedules",
+          "score": 8
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-006",
+          "text": "Some consultants value variety but find travel and deadlines tiring.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-007",
+      "career_title": "Learning and Development Specialist",
+      "description": "Designs and delivers programmes that help people develop professional skills.",
+      "typical_responsibilities": [
+        "Identify learning needs",
+        "Design training programmes",
+        "Facilitate workshops"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Degree in psychology, education or related discipline",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Survey design",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Presentation software",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Data interpretation",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Communication",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Facilitation",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Empathy",
+          "description": "",
+          "importance": 9
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "Training or facilitation experience",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 500000,
+        "maximum": 2200000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Frequent interaction with people",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Collaborative work",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Helping people develop skills",
+          "description": "",
+          "importance": 10
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Visible contribution to people's development",
+          "score": 9
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Repeated delivery of similar programmes",
+          "score": 5
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-007",
+          "text": "Some specialists find learner progress rewarding.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-008",
+      "career_title": "Cybersecurity Analyst",
+      "description": "Monitors systems, investigates security events and reduces cyber risks.",
+      "typical_responsibilities": [
+        "Monitor security alerts",
+        "Investigate suspicious activity",
+        "Document incidents"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Computing education or equivalent preparation",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Networking",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Operating systems",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Python",
+          "description": "",
+          "importance": 6
+        },
+        {
+          "characteristic": "Security analysis",
+          "description": "",
+          "importance": 10
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Analytical thinking",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Attention to detail",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Written communication",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "IT or security operations experience",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 600000,
+        "maximum": 2800000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Independent work",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Analytical problem solving",
+          "description": "",
+          "importance": 9
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Work on important security problems",
+          "score": 9
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Incident response can be time-sensitive",
+          "score": 7
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-008",
+          "text": "Some analysts enjoy investigative work but find urgent incidents stressful.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-009",
+      "career_title": "UX Researcher",
+      "description": "Studies how people use products and communicates findings to improve user experiences.",
+      "typical_responsibilities": [
+        "Plan user research",
+        "Conduct interviews and usability studies",
+        "Analyse user insights"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Degree in psychology, design or related discipline",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Research methods",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Survey design",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Data interpretation",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Communication",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Empathy",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Critical thinking",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "User or qualitative research experience",
+          "description": "",
+          "importance": 7
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 700000,
+        "maximum": 3000000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Frequent interaction with people",
+          "description": "",
+          "importance": 9
+        },
+        {
+          "characteristic": "Independent work",
+          "description": "",
+          "importance": 6
+        },
+        {
+          "characteristic": "Team collaboration",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Direct insight into user needs",
+          "score": 8
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Research findings may be difficult to operationalise",
+          "score": 6
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-009",
+          "text": "Some researchers enjoy understanding people's needs and behaviours.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    },
+    {
+      "career_id": "CAR-010",
+      "career_title": "Business Development Manager",
+      "description": "Identifies business opportunities and develops relationships for commercial growth.",
+      "typical_responsibilities": [
+        "Identify potential clients",
+        "Build business relationships",
+        "Negotiate opportunities"
+      ],
+      "educational_qualifications": [
+        {
+          "characteristic": "Relevant degree or equivalent experience",
+          "description": "",
+          "importance": 5
+        }
+      ],
+      "technical_skills": [
+        {
+          "characteristic": "Presentation software",
+          "description": "",
+          "importance": 7
+        },
+        {
+          "characteristic": "Spreadsheet modelling",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "soft_skills": [
+        {
+          "characteristic": "Communication",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Negotiation",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Relationship building",
+          "description": "",
+          "importance": 10
+        }
+      ],
+      "professional_experience": [
+        {
+          "characteristic": "Sales or business development experience",
+          "description": "",
+          "importance": 8
+        }
+      ],
+      "salary_range_inr": {
+        "minimum": 700000,
+        "maximum": 4000000
+      },
+      "geographical_availability": [
+        "India",
+        "UK",
+        "USA",
+        "Singapore"
+      ],
+      "work_style": [
+        {
+          "characteristic": "Client interaction",
+          "description": "",
+          "importance": 10
+        },
+        {
+          "characteristic": "Frequent travel",
+          "description": "",
+          "importance": 8
+        },
+        {
+          "characteristic": "Leadership responsibilities",
+          "description": "",
+          "importance": 6
+        }
+      ],
+      "advantages": [
+        {
+          "characteristic": "Potential for performance-linked rewards",
+          "score": 8
+        }
+      ],
+      "disadvantages": [
+        {
+          "characteristic": "Commercial targets and negotiation pressure",
+          "score": 8
+        }
+      ],
+      "opinions_and_experiences": [
+        {
+          "opinion_id": "OP-010",
+          "text": "Some professionals enjoy relationship building; others dislike target-driven work.",
+          "context": "General fictional career observation"
+        }
+      ],
+      "record_version": "1.0"
+    }
+  ]
+}

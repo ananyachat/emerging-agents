@@ -101,7 +101,7 @@ import os
 
 
 root_dir = os.path.dirname(os.getcwd())
-data_dir = os.path.join(root_dir, "data")
+data_dir = os.path.join(root_dir, "data", "v0.1")
 
 for f in os.listdir(data_dir):
     with open(os.path.join(data_dir, f)) as profiles:

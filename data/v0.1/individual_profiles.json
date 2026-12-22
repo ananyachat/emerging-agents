@@ -1,0 +1,378 @@
+{
+  "dataset_version": "1.0",
+  "profiles": [
+    {
+      "profile_id": "IND-001",
+      "name": "Aarav Mehta",
+      "age": 29,
+      "professional_experience": [
+        {
+          "organisation": "Northstar Analytics",
+          "role": "Data Analyst",
+          "start_date": "July 2021",
+          "end_date": "October 2024",
+          "responsibilities": [
+            "Analysed datasets using Python and SQL",
+            "Prepared dashboards for internal teams"
+          ],
+          "achievements": [
+            "Automated a recurring reporting workflow"
+          ]
+        },
+        {
+          "organisation": "Meridian Insights",
+          "role": "Senior Analyst",
+          "start_date": "November 2024",
+          "end_date": "Present",
+          "responsibilities": [
+            "Develops analytical solutions",
+            "Reviews junior analysts' work"
+          ],
+          "achievements": []
+        }
+      ],
+      "educational_experience": [
+        {
+          "qualification": "MSc Applied Mathematics",
+          "institution": "Western Institute of Science",
+          "completion_date": "June 2021",
+          "projects_and_achievements": [
+            "Completed a project on optimisation methods"
+          ]
+        }
+      ],
+      "research_papers": [],
+      "individual_projects": [
+        {
+          "title": "Personal Expense Analyser",
+          "description": "A Python tool for categorising personal expenses."
+        }
+      ],
+      "technical_skills": [
+        "Python",
+        "SQL",
+        "Data analysis",
+        "Statistics"
+      ],
+      "soft_skills": [
+        "Analytical thinking",
+        "Written communication",
+        "Team collaboration"
+      ],
+      "awards_and_scholarships": [],
+      "current_location": "Pune, India",
+      "minimum_salary_expectation_inr": 1200000,
+      "preferences": {
+        "prefer_to_have": [
+          "Independent work",
+          "Analytical problem solving"
+        ],
+        "prefer_to_avoid": [
+          "Frequent client interaction",
+          "Frequent travel"
+        ]
+      },
+      "constraints": {
+        "must_have": [
+          "Python"
+        ],
+        "must_not_have": [
+          "Mandatory relocation outside India"
+        ]
+      },
+      "additional_information": [
+        "Interested in technically challenging work."
+      ]
+    },
+    {
+      "profile_id": "IND-002",
+      "name": "Mira Shah",
+      "age": 26,
+      "professional_experience": [
+        {
+          "organisation": "BrightPath Digital",
+          "role": "Software Engineer",
+          "start_date": "August 2022",
+          "end_date": "Present",
+          "responsibilities": [
+            "Develops backend services using Python",
+            "Works with product and engineering teams"
+          ],
+          "achievements": [
+            "Improved an internal data-processing service"
+          ]
+        }
+      ],
+      "educational_experience": [
+        {
+          "qualification": "BTech Computer Science",
+          "institution": "Central Technical University",
+          "completion_date": "May 2022",
+          "projects_and_achievements": [
+            "Built a distributed task scheduling prototype"
+          ]
+        }
+      ],
+      "research_papers": [],
+      "individual_projects": [
+        {
+          "title": "Open-source Task Board",
+          "description": "A collaborative task management application."
+        }
+      ],
+      "technical_skills": [
+        "Python",
+        "Java",
+        "Software design",
+        "Databases"
+      ],
+      "soft_skills": [
+        "Team collaboration",
+        "Problem solving",
+        "Adaptability"
+      ],
+      "awards_and_scholarships": [
+        "Department project award"
+      ],
+      "current_location": "Bengaluru, India",
+      "minimum_salary_expectation_inr": 1500000,
+      "preferences": {
+        "prefer_to_have": [
+          "Team collaboration",
+          "Building software products",
+          "Flexible working arrangements"
+        ],
+        "prefer_to_avoid": [
+          "Frequent public speaking"
+        ]
+      },
+      "constraints": {
+        "must_have": [
+          "Software development work"
+        ],
+        "must_not_have": [
+          "Routine sales responsibilities"
+        ]
+      },
+      "additional_information": [
+        "Open to relocating within India."
+      ]
+    },
+    {
+      "profile_id": "IND-003",
+      "name": "Kabir Rao",
+      "age": 34,
+      "professional_experience": [
+        {
+          "organisation": "Civic Futures",
+          "role": "Programme Coordinator",
+          "start_date": "January 2018",
+          "end_date": "Present",
+          "responsibilities": [
+            "Coordinates multi-stakeholder programmes",
+            "Prepares reports and delivery schedules"
+          ],
+          "achievements": [
+            "Coordinated a programme involving several partner organisations"
+          ]
+        }
+      ],
+      "educational_experience": [
+        {
+          "qualification": "MBA",
+          "institution": "Lakeside School of Management",
+          "completion_date": "April 2017",
+          "projects_and_achievements": [
+            "Completed a capstone project on organisational strategy"
+          ]
+        }
+      ],
+      "research_papers": [],
+      "individual_projects": [],
+      "technical_skills": [
+        "Spreadsheet modelling",
+        "Presentation software",
+        "Project planning"
+      ],
+      "soft_skills": [
+        "Communication",
+        "Negotiation",
+        "Leadership",
+        "Team collaboration"
+      ],
+      "awards_and_scholarships": [],
+      "current_location": "Delhi, India",
+      "minimum_salary_expectation_inr": 1800000,
+      "preferences": {
+        "prefer_to_have": [
+          "Leadership responsibilities",
+          "Frequent interaction with people",
+          "Strategic problem solving"
+        ],
+        "prefer_to_avoid": [
+          "Highly repetitive individual tasks"
+        ]
+      },
+      "constraints": {
+        "must_have": [
+          "People-facing responsibilities"
+        ],
+        "must_not_have": [
+          "Roles with no stakeholder interaction"
+        ]
+      },
+      "additional_information": [
+        "Interested in roles with visible organisational impact."
+      ]
+    },
+    {
+      "profile_id": "IND-004",
+      "name": "Sana Iyer",
+      "age": 31,
+      "professional_experience": [
+        {
+          "organisation": "Vector Research Lab",
+          "role": "Research Associate",
+          "start_date": "September 2020",
+          "end_date": "Present",
+          "responsibilities": [
+            "Conducts literature reviews and computational experiments",
+            "Writes technical reports"
+          ],
+          "achievements": [
+            "Co-authored a peer-reviewed paper"
+          ]
+        }
+      ],
+      "educational_experience": [
+        {
+          "qualification": "PhD Physics",
+          "institution": "Institute of Fundamental Studies",
+          "completion_date": "August 2020",
+          "projects_and_achievements": [
+            "Doctoral research on computational materials"
+          ]
+        }
+      ],
+      "research_papers": [
+        "Computational study of synthetic material systems (fictional paper)"
+      ],
+      "individual_projects": [
+        {
+          "title": "Research Literature Mapper",
+          "description": "A prototype for organising research papers by topic."
+        }
+      ],
+      "technical_skills": [
+        "Python",
+        "Scientific computing",
+        "Mathematical modelling",
+        "Research methods"
+      ],
+      "soft_skills": [
+        "Critical thinking",
+        "Technical writing",
+        "Independent work"
+      ],
+      "awards_and_scholarships": [
+        "Doctoral research fellowship"
+      ],
+      "current_location": "Hyderabad, India",
+      "minimum_salary_expectation_inr": 2000000,
+      "preferences": {
+        "prefer_to_have": [
+          "Independent work",
+          "Research and experimentation",
+          "Analytical problem solving"
+        ],
+        "prefer_to_avoid": [
+          "Frequent sales interaction",
+          "Highly repetitive administration"
+        ]
+      },
+      "constraints": {
+        "must_have": [
+          "Research-oriented responsibilities"
+        ],
+        "must_not_have": [
+          "Mandatory sales targets"
+        ]
+      },
+      "additional_information": [
+        "Interested in applying research skills to practical problems."
+      ]
+    },
+    {
+      "profile_id": "IND-005",
+      "name": "Devika Nair",
+      "age": 28,
+      "professional_experience": [
+        {
+          "organisation": "PeopleBridge Services",
+          "role": "Learning and Development Specialist",
+          "start_date": "June 2021",
+          "end_date": "Present",
+          "responsibilities": [
+            "Designs employee learning programmes",
+            "Facilitates workshops and gathers feedback"
+          ],
+          "achievements": [
+            "Designed an employee onboarding programme"
+          ]
+        }
+      ],
+      "educational_experience": [
+        {
+          "qualification": "MA Psychology",
+          "institution": "South Coast University",
+          "completion_date": "May 2021",
+          "projects_and_achievements": [
+            "Completed a project on workplace motivation"
+          ]
+        }
+      ],
+      "research_papers": [],
+      "individual_projects": [
+        {
+          "title": "Workshop Feedback Toolkit",
+          "description": "Templates for collecting and summarising workshop feedback."
+        }
+      ],
+      "technical_skills": [
+        "Survey design",
+        "Data interpretation",
+        "Presentation software"
+      ],
+      "soft_skills": [
+        "Empathy",
+        "Facilitation",
+        "Communication",
+        "Conflict resolution"
+      ],
+      "awards_and_scholarships": [],
+      "current_location": "Kochi, India",
+      "minimum_salary_expectation_inr": 1000000,
+      "preferences": {
+        "prefer_to_have": [
+          "Helping people develop skills",
+          "Frequent interaction with people",
+          "Collaborative work"
+        ],
+        "prefer_to_avoid": [
+          "Highly technical programming tasks"
+        ]
+      },
+      "constraints": {
+        "must_have": [
+          "People-development responsibilities"
+        ],
+        "must_not_have": [
+          "Full-time software engineering"
+        ]
+      },
+      "additional_information": [
+        "Interested in roles combining psychology and organisational development."
+      ]
+    }
+  ]
+}
