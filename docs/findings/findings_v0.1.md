@@ -28,7 +28,7 @@ Now let us look at the actual scores computed using an scoring algorithm matchin
 
 # Results from matching algorithm
 
-We use a simple word-matching algorithm by counting the common words in the individual profile and the career profile. Detailed algorithm is provided in the file [methodology.md](methodology.md). Using this methodology and the python script [matching.py](../agents/matching.py), we generate the following table of scores for each pair of individual profile and career profile.
+We use a simple word-matching algorithm by counting the common words in the individual profile and the career profile. Detailed algorithm is provided in the file [methodology.md](../methodology/methodology_v0.1.md). Using this methodology and the python script [matching.py](../agents/matching.py), we generate the following table of scores for each pair of individual profile and career profile.
 
 | Career \ Individual| IND-001 | IND-002 | IND-003 | IND-004 | IND-005 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
