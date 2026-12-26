@@ -2,7 +2,7 @@
 
 We are using here the first version of our career and individual profiles databases. The details of these profiles are provided in the files [career_knowledgebase.json](../data/v0.1/career_knowledgebase.json) and [individual_profiles.json](../data/v0.1/individual_profiles.json), respectively.
 
-For quick look, we liste below the titles of all the 10 career options and recent job titles of all the 5 individuals.
+For quick look, we list below the titles of all the 10 career options and recent job titles of all the 5 individuals.
 
 **Career Profiles:**
 
@@ -19,12 +19,12 @@ For quick look, we liste below the titles of all the 10 career options and recen
 Let us first guess the matching based on these titles.
 
 1. IND-001 is a data analyst. He has past experience as an analyst. The only career title matching is Data Scientist which is CAR-001. However, a Cybersecurity Analyst (CAR-008) or a Machine Learning Engineer (CAR-002) could also match.
-2. IND-002 is a Software Engineer. The obvious title-to-tile match is CAR-004. However, a Machine Learning Engineer (CAR-002) or a Cybersecurity Analyst (CAR-008) could also be a match.
+2. IND-002 is a Software Engineer. The obvious title-to-title match is CAR-004. However, a Machine Learning Engineer (CAR-002) or a Cybersecurity Analyst (CAR-008) could also be a match.
 3. IND-003 is a Programme Coordinator. Looking at the title, the only match seems to be the Management Consultant (CAR-006).
 4. IND-004 is a Research associate. There is only one research career profile available by the title AI Research Scientist (CAR-003). However, a Data Scientist (CAR-001) career is also suited for a research oriented mindset. Depending on the individual preferences, field of research, and career profile requirements, Machine Learning Engineer (CAR-002), Software Engineer (CAR-004), Learning and Development Specialist (CAR-007), Cybersecurity Analyst (CAR-008), and UX Researcher (CAR-009) could also be a good fit.
 5. IND-005 is a Learning and Development Specialist. This title seems to be too explicit to match any other given career profiles. Probably the only match for this one is the title-to-title match with CAR-007.
 
-Now let us look at the actual scores computed using an scoring algorithm matching all the details of individual profiles with the career profiles.
+Now let us look at the actual scores computed using a scoring algorithm matching all the details of individual profiles with the career profiles.
 
 # Results from matching algorithm
 
@@ -55,9 +55,7 @@ As per the highest scores displayed above, we have the following map:
 
 The above mapping mostly in sync with the assessments made before based solely on the titles. In fact, we can note here that the alternative options proposed before have just slightly lower scores above as compared to the highest ranked career options. 
 
-In particular, IND-002, a software engineer is mapped to CAR-002, a machine learning engineer, instead of CAR-004, a software engineer. The highest score for CAR-002 in this case is 0.40 and that of our obvious title-to-tile match guess is 0.38, the next best score.
-
-We'll see in the next section if the algorithm choosing CAR-002 over CAR-004 for IND-002 had made the right choice or if we missed something.
+In particular, IND-002, a software engineer is mapped to CAR-002, a machine learning engineer, instead of CAR-004, a software engineer. The highest score for CAR-002 in this case is 0.40 and that of our obvious title-to-title match guess is 0.38, the next best score. We'll see in the next section why the algorithm chose CAR-002 over CAR-004 for IND-002.
 
 # Analysing the results
 
@@ -80,7 +78,9 @@ As we can see, there is not much difference between the two profiles CAR-002 and
 
 ## Observations
 
-1. Current matching algorithm works well for cases where the profiles are simple and obvious to match but it does not take care of the layers, complexity and weightage that each individual or a career profile might put on certain features.
-2. The matching is performed literally word-to-word. So if there is separate word used by a career profile that carries the same meaning that another word has in an individual profile, then this word would never be taken into account for matching the two profiles. If the word carries high weightage for both the profiles, then this process has a high chances of leading to a mismatch if the layer of giving weightage to the importance scores is added to the algorithm.
-3. Current algorithm does not take into consideration the number of years of experience of the individual which usually is one of the critical fields for a career profile.
-4. The individual might have a skill at a beginner level but a career profile might need that skill at an expert level. Current algorithm does not take into account the partial match. It will assign the same score to an individual with expert level vs an individual with beginner level.
+1. Current matching algorithm might work well for cases where the profiles are simple and obvious to match (like the one we have here) but it does not take care of the layers, complexity and weightage that each individual or a career profile might put on certain features.
+2. The matching is performed literally word-to-word. So if there is separate word used by a career profile that carries the same meaning that another word has in an individual profile, then this word would never be taken into account for matching the two profiles. If the word carries high weightage for both the profiles, then this process has a high chance of leading to a mismatch if the layer of giving weightage to the importance scores is added to the algorithm.
+3. If an individual wants to avoid certain features of a career or wants to put them as hard constraints, the current algorithm incorporates this by making sure that those keywords (defining the constraints) are not present in the career profile. However, a career profile that does not mention a job feature, does not always imply that the feature is altogether absent in that career. Sometimes such features are implicit and can be inferred only by considering the overall career profile.
+4. Current algorithm does not take into consideration the number of years of experience of the individual which usually is one of the critical fields for a career profile.
+5. The individual might have a skill at a beginner level but a career profile might need that skill at an expert level. Current algorithm does not take into account the partial match. It will assign the same score to an individual with expert level vs an individual with beginner level.
+6. Along with taking into consideration the number of words that are common between the descriptions of the individual profile and career profile, current algorithm also takes into consideration the total number of words in the career profile for normalisation. This might put the preference of one career over another incorrectly if the additional (uncommon) words are not very relevant for choosing the career profile.
