@@ -1,6 +1,6 @@
 # Career and Individual Profiles
 
-We are using here the first version of our career and individual profiles databases. The details of these profiles are provided in the files [career_knowledgebase.json](../data/v0.1/career_knowledgebase.json) and [individual_profiles.json](../data/v0.1/individual_profiles.json), respectively.
+We are using here the first version of our career and individual profiles databases. The details of these profiles are provided in the files [career_knowledgebase.json](../../data/v0.1/career_knowledgebase.json) and [individual_profiles.json](../../data/v0.1/individual_profiles.json), respectively.
 
 For quick look, we list below the titles of all the 10 career options and recent job titles of all the 5 individuals.
 
@@ -28,7 +28,7 @@ Now let us look at the actual scores computed using a scoring algorithm matching
 
 # Results from matching algorithm
 
-We use a simple word-matching algorithm by counting the common words in the individual profile and the career profile. Detailed algorithm is provided in the file [methodology.md](../methodology/methodology_v0.1.md). Using this methodology and the python script [matching.py](../agents/matching.py), we generate the following table of scores for each pair of individual profile and career profile.
+We use a simple word-matching algorithm by counting the common words in the individual profile and the career profile. Detailed algorithm is provided in the file [methodology.md](../methodology/methodology_v0.1.md). Using this methodology and the python script [matching.py](../../agents/matching.py), we generate the following table of scores for each pair of individual profile and career profile.
 
 | Career \ Individual| IND-001 | IND-002 | IND-003 | IND-004 | IND-005 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
